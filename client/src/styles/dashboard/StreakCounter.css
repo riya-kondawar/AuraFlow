@@ -1,0 +1,47 @@
+.streak-counter {
+  background: var(--card-bg);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px var(--shadow);
+  text-align: center;
+  border: 2px solid var(--neutral);
+}
+
+.streak-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.streak-display {
+  margin: 1rem 0;
+}
+
+.streak-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.streak-message {
+  font-size: 1rem;
+  color: var(--text);
+  margin-top: 0.5rem;
+}
+
+.streak-tip {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tip-icon {
+  font-size: 50px;
+}

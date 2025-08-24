@@ -1,0 +1,63 @@
+/* src/styles/common/Footer.css */
+
+.footer {
+  background: var(--violet-light);
+  color: var(--text);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-top: 2px solid var(--primary-light);
+}
+
+/* Text links like About, Privacy, Terms */
+.footer-text-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-text-links a {
+  color: var(--text);
+  text-decoration: none;
+  transition: var(--transition, all 0.3s ease);
+}
+
+.footer-text-links a:hover {
+  color: var(--primary, #6c5ce7);
+  text-decoration: none;
+}
+
+/* Social icons container */
+.footer-social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-social-links a {
+  color: var(--text);
+  font-size: 1.3rem;
+  transition: var(--transition, all 0.3s ease);
+}
+
+.footer-social-links a:hover {
+  color: var(--primary, #6c5ce7);
+  transform: translateY(-2px);
+}
+
+.heart{
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .footer-text-links {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .footer-social-links {
+    gap: 0.8rem;
+  }
+}

@@ -1,0 +1,172 @@
+/* src/styles/MoodCalendar.css */
+.mood-calendar {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px var(--shadow);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Header */
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.month-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.4rem;
+  color: var(--text-light);
+  transition: all 0.2s ease;
+  padding: 0.3rem;
+  border-radius: 50%;
+}
+
+.nav-button:hover {
+  background: rgba(108, 92, 231, 0.08);
+  color: var(--primary);
+}
+
+/* Error + Loading */
+.calendar-error {
+  background: #ffecec;
+  color: var(--danger);
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.calendar-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+/* Grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.day-header {
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-light);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.calendar-cell {
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 0.6rem;
+  text-align: center;
+  cursor: pointer;
+  min-height: 70px;
+  position: relative;
+  box-shadow: 0 2px 6px var(--shadow);
+  transition: all 0.25s ease;
+}
+
+.calendar-cell:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+/* Today highlight */
+.calendar-cell.today {
+  border: 2px solid var(--primary);
+  background: linear-gradient(135deg, #f5f2ff, #f0faff);
+}
+
+/* Days not in this month */
+.calendar-cell.other-month {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.day-number {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+  color: var(--text);
+}
+
+/* Mood indicator (dot) */
+.mood-indicator {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin: 0 auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Legend */
+.calendar-legend {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.legend-color {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .calendar-cell {
+    min-height: 55px;
+    padding: 0.4rem;
+  }
+  .day-number {
+    font-size: 0.8rem;
+  }
+  .month-title {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendar-grid {
+    gap: 0.3rem;
+  }
+  .calendar-cell {
+    min-height: 45px;
+  }
+  .legend-item {
+    font-size: 0.75rem;
+  }
+}
